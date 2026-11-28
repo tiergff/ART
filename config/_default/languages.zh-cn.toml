@@ -82,6 +82,6 @@ title = "&T 造物"
   # ]
 
   links = [
-    { youtube = "https://space.bilibili.com/4294738" },
+    { bilibili = "https://space.bilibili.com/4294738" }
   ]
 
