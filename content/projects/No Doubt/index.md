@@ -34,4 +34,5 @@ showAuthorsBadges : false
 {{< gallery >}}
   <img src="01.jpg" class="grid-w50" />
   <img src="NO-DOUBT.jpg" class="grid-w50" />
+  <img src="02.jpg" class="grid-w50" />
 {{< /gallery >}}
