@@ -25,14 +25,20 @@ showAuthorsBadges : false
   <img src="04.jpg" class="grid-w50" />
 {{< /gallery >}}
 
+　　
+{{< button href="https://pan.baidu.com/s/1pd8RZAkjZxGyjhKpDXKB2g?pwd=f30g" target="blank" >}}
+下载试玩
+{{< /button >}}
+
 ## 过程图、参考图
 
 　　第一次尝试将三渲二用在游戏上，感觉还可以，但还不够好。
 
 　　用AI生成的头像。
-
 {{< gallery >}}
   <img src="05.jpg" class="grid-w33" />
   <img src="06.jpg" class="grid-w33" />
   <img src="07.jpg" class="grid-w33" />
 {{< /gallery >}}
+　　
+{{< bilibili BV1pqLV6JEwQ >}}

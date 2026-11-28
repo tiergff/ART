@@ -16,6 +16,8 @@ showAuthorsBadges : false
 
 　　去年在Steam上买了RPG Developer Bakin这个软件，一直没有使用过，于是想试一试用它制作游戏。
 
+{{< bilibili BV1tiGH6GEw8 >}}
+　　
 {{< gallery >}}
   <img src="01.jpg" class="grid-w50" />
   <img src="03.jpg" class="grid-w50" />
