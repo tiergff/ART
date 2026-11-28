@@ -4,7 +4,7 @@ date: 2025-09-19
 draft: false
 description: ""
 tags: [ "GameMaker", "游戏"]
-series: ["GameMaker"]
+series: ["制作游戏"]
 series_order: 3
 showAuthor: true
 authors:
