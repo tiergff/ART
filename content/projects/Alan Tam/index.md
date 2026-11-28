@@ -6,8 +6,8 @@ description: "胖伦"
 tags: ["雕刻", "Blender"]
 #series: ["雕刻"]
 #series_order: 3
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

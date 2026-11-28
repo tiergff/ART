@@ -6,8 +6,8 @@ description: "Alfa Romeo Giulietta Spider 1961"
 tags: [ "Blender", "On Your Mark"]
 series: ["On Your Mark"]
 series_order: 3
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

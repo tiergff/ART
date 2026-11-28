@@ -6,8 +6,8 @@ description: "ASKA"
 tags: ["雕刻", "CHAGE and ASKA", "Blender"]
 series: ["CHAGE and ASKA"]
 series_order: 5
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

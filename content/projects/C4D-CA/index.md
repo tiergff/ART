@@ -6,8 +6,8 @@ description: ""
 tags: ["CHAGE and ASKA", "C4D"]
 series: ["CHAGE and ASKA"]
 series_order: 1
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

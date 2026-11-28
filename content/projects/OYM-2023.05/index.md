@@ -6,8 +6,8 @@ description: "On Your Mark 2023.05"
 tags: [ "Blender", "On Your Mark"]
 series: ["On Your Mark"]
 series_order: 7
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

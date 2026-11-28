@@ -6,8 +6,8 @@ description: "Nobody But You"
 tags: ["自制动画", "Nobody But You", "Blender"]
 series: ["Nobody But You"]
 series_order: 3
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

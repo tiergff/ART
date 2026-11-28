@@ -6,8 +6,8 @@ description: "On Your Mark"
 tags: ["雕刻", "On Your Mark", "Blender"]
 series: ["On Your Mark"]
 series_order: 1
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

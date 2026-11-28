@@ -6,8 +6,8 @@ description: ""
 tags: ["素描", "CHAGE and ASKA"]
 series: ["CHAGE and ASKA"]
 series_order: 4
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

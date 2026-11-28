@@ -5,8 +5,8 @@ description: "Tenma"
 tags: ["雕刻", "Blender"]
 #series: ["City Hunter"]
 #series_order: 1
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

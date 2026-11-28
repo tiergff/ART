@@ -6,8 +6,8 @@ description: "game"
 tags: ["游戏", "Bakin"]
 series: ["制作游戏"]
 series_order: 4
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

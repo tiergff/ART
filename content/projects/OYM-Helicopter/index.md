@@ -6,8 +6,8 @@ description: "Helicopter"
 tags: [ "Blender", "On Your Mark"]
 series: ["On Your Mark"]
 series_order: 2
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

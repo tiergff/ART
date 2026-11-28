@@ -6,8 +6,8 @@ description: "DIY"
 tags: ["DIY"]
 series: ["DIY"]
 series_order: 1
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

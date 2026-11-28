@@ -6,8 +6,8 @@ description: "TREE"
 tags: ["雕刻", "CHAGE and ASKA", "Blender"]
 series: ["CHAGE and ASKA"]
 series_order: 2
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

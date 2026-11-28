@@ -6,8 +6,8 @@ description: ""
 tags: [ "Blender", "City Hunter"]
 series: ["City Hunter"]
 series_order: 2
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

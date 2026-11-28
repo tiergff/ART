@@ -6,8 +6,8 @@ description: ""
 tags: [ "Blender"]
 #series: ["On Your Mark"]
 #series_order: 4
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

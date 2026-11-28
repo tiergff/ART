@@ -4,8 +4,8 @@ date: 2026-11-22
 draft: false
 description: ""
 tags: ["Blender"]
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

@@ -6,8 +6,8 @@ description: "Saeba Ryo"
 tags: ["雕刻", "Blender", "City Hunter"]
 series: ["City Hunter"]
 series_order: 1
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

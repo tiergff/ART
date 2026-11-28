@@ -6,8 +6,8 @@ description: "game"
 tags: ["游戏", "GameMaker"]
 series: ["制作游戏"]
 series_order: 5
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

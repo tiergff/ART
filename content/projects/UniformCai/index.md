@@ -6,8 +6,8 @@ description: ""
 tags: [ "Blender", "雕刻", "手办"]
 #series: ["雕刻"]
 #series_order: 4
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

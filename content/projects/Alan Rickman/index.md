@@ -4,8 +4,8 @@ date: 2026-01-10
 draft: false
 description: "AR"
 tags: ["雕刻", "Blender"]
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---

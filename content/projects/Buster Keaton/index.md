@@ -6,8 +6,8 @@ description: "Buster Keaton"
 tags: ["雕刻", "Blender"]
 #series: ["雕刻"]
 #series_order: 2
-showAuthor: true
-authors:
+showAuthor: false
+author:
   - "Tiergff"
 showAuthorsBadges : false 
 ---
