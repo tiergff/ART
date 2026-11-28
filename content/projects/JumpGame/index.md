@@ -29,6 +29,7 @@ showAuthorsBadges : false
 {{< /button >}}
 
 ![](01.jpg)
+![](featured.jpg)
 
 
 
