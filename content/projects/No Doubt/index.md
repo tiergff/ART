@@ -20,7 +20,7 @@ showAuthorsBadges : false
 
 　　2026.05.29 Cycles渲染
 
-　　当时只雕了ASKA，没有雕Chage，终于我把这张图做完了。
+　　当时只雕了ASKA，没有雕Chage，终于我把这张图做完了，弥补了5年前的遗憾。
 
 
 {{< gallery >}}

@@ -18,7 +18,7 @@ showAuthorsBadges : false
 
 　　制作起来很简单。
 
-　　最后再用blender新增的后期滤镜修饰一下，感觉很不错。
+　　最后再用blender新增的后期滤镜修饰一下，感觉不错。
 
   <img src="featured.jpg">
 
